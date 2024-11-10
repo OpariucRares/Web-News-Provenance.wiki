@@ -1,1 +1,1 @@
-Welcome to the Web-News-Provenance wiki!
+Introduce the project, its goals, and provide an overview of the wiki structure. Mention team members and include a link to the main GitHub repository.
