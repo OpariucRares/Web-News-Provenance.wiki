@@ -5,5 +5,5 @@
 - [API Documentation](https://github.com/OpariucRares/Web-News-Provenance/wiki/API-Documentation)
 - [Knowledge Model and Data Structures](https://github.com/OpariucRares/Web-News-Provenance/wiki/Knowledge-Model-and-Data-Structures)
 - [User Guide](https://github.com/OpariucRares/Web-News-Provenance/wiki/User-Guide)
-- [Testing and Quality Assurance (if we have time)](https://github.com/OpariucRares/Web-News-Provenance/wiki/Testing-and-Quality-Assurance-(if-we-have-time))
+- [Testing and Quality Assurance](https://github.com/OpariucRares/Web-News-Provenance/wiki/Testing-and-Quality-Assurance)
 - [Deployment](https://github.com/OpariucRares/Web-News-Provenance/wiki/Deployment)
