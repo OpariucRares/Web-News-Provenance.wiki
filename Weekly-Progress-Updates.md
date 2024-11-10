@@ -4,6 +4,7 @@ Tablan Andrei-Razvan: Research & Requirements Analysis
 - Study W3C PROV standards, Europeana Stories, and The London Gazette for inspiration on provenance modeling and visualization.
 - Research metadata standards (DCMI, IPTC, schema.org) and knowledge sources (DBpedia, Wikidata) for content categorization.
 - Document research findings on the project wiki.
+
 Opariuc Rares-Ioan: Project Setup & Documentation
 - Set up GitHub repository and README.md with initial project description and goals.
 - Create the public wiki for project updates
