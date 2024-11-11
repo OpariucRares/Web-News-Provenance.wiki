@@ -6,13 +6,13 @@ Tablan Andrei-Razvan: Research & Requirements Analysis
 - Document research findings on the project wiki.
 
 Opariuc Rares-Ioan: Project Setup & Documentation
-- Set up GitHub repository and README.md with initial project description and goals.
-- Create the public wiki for project updates
-- Study Scholarly HTML document template and have a starting structure
+- Set up GitHub repository and README.md with initial project description, goals and licenses for code and data
+- Create the public wiki for project updates with tags
+- Set up a Scholarly HTML document template
 
 ### Deliverables
-- Basic setup Project Repository with README
-- Public Wiki structure and documentation Documentation of project requirements
+- Basic setup Project Repository with README, goals and licenses
+- Public Wiki structure with tags
 - Scholarly HTML document template structure
 
 ## Tags
