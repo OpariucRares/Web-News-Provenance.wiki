@@ -38,3 +38,6 @@ Here are the main Deliverables of the Project:
 
 5. A fully implemented and deployed – e.g. in the cloud – solution of the software project.
     - Relevant pages from the wiki: [Deployment](https://github.com/OpariucRares/Web-News-Provenance/wiki/Deployment)
+
+## Tags
+project, infoiasi, wade
