@@ -14,3 +14,6 @@ Opariuc Rares-Ioan: Project Setup & Documentation
 - Basic setup Project Repository with README
 - Public Wiki structure and documentation Documentation of project requirements
 - Scholarly HTML document template structure
+
+## Tags
+project, infoiasi
