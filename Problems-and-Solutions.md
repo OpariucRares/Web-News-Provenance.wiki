@@ -1,5 +1,3 @@
-# Project Report
-
 ## 1. Usage of dotNetRDF
 **Problem:**
 - Documentation was outdated and incomplete.
