@@ -2,4 +2,4 @@
 - [Home](https://github.com/OpariucRares/Web-News-Provenance/wiki)
 - [Knowledge Model and Data Structures](https://github.com/OpariucRares/Web-News-Provenance/wiki/Knowledge-Model-and-Data-Structures)
 - [Progress Updates](https://github.com/OpariucRares/Web-News-Provenance/wiki/Progress-Updates)
-- [Problems-and-Solutions](https://github.com/OpariucRares/Web-News-Provenance/wiki/Problems-and-Solutions)
+- [Problems and Solutions](https://github.com/OpariucRares/Web-News-Provenance/wiki/Problems-and-Solutions)
